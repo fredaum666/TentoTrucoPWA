@@ -1,0 +1,41 @@
+.container {
+  margin-top: 16px;
+  margin-bottom: 16px;
+  margin-left: 32px;
+  margin-right: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 200px;
+}
+.secondaryButtonContainer {
+  margin-top: 6px;
+  margin-bottom: 6px;
+  background-color: var(--color-secondary);
+  border-radius: 36px;
+}
+.primaryButtonContainer {
+  margin-top: 6px;
+  margin-bottom: 6px;
+  background-color: var(--color-tertiary);
+  border-radius: 36px;
+}
+.buttonBase {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  width: 100%;
+}
+.mainButtonText {
+  color: var(--color-light-white);
+  font-family: var(--font-semibold);
+}
+.buttonText {
+  color: var(--color-primary);
+  font-family: var(--font-semibold);
+  text-align: center;
+}

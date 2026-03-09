@@ -1,0 +1,129 @@
+@font-face {
+  font-family: 'Font-Bold';
+  src: url('/fonts/Montserrat-Bold.otf') format('opentype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Font-SemiBold';
+  src: url('/fonts/Montserrat-SemiBold.otf') format('opentype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Font-Regular';
+  src: url('/fonts/Montserrat-Regular.otf') format('opentype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Font-Medium';
+  src: url('/fonts/Montserrat-Medium.otf') format('opentype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Font-Thin';
+  src: url('/fonts/Montserrat-Thin.otf') format('opentype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Font-Light';
+  src: url('/fonts/Montserrat-Light.otf') format('opentype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Font-Game';
+  src: url('/fonts/No-Continue.ttf') format('truetype');
+  font-display: swap;
+}
+
+:root {
+  --color-primary: #ecf0f1;
+  --color-secondary: #312651;
+  --color-tertiary: #4C6AF0;
+  --color-light-tertiary: #dbe1fc;
+  --color-gray: #83829A;
+  --color-gray2: #C1C0C8;
+  --color-gray3: #EEEEEE;
+  --color-white: #F3F4F8;
+  --color-light-white: #FAFAFC;
+
+  --font-regular: 'Font-Regular', sans-serif;
+  --font-medium: 'Font-Medium', sans-serif;
+  --font-semibold: 'Font-SemiBold', sans-serif;
+  --font-bold: 'Font-Bold', sans-serif;
+  --font-game: 'Font-Game', sans-serif;
+
+  --shadow-small: 0 2px 4px rgba(0, 0, 0, 0.25);
+  --shadow-medium: 0 2px 6px rgba(0, 0, 0, 0.25);
+
+  --size-xsmall: 10px;
+  --size-small: 12px;
+  --size-medium: 16px;
+  --size-large: 20px;
+  --size-xlarge: 24px;
+  --size-xxlarge: 32px;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  height: 100%;
+  height: -webkit-fill-available;
+}
+
+body {
+  height: 100%;
+  height: -webkit-fill-available;
+  background-color: var(--color-secondary);
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+#root {
+  width: 100%;
+  max-width: 480px;
+  height: 100%;
+  min-height: 100%;
+  background-color: var(--color-primary);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  padding: 0;
+}
+
+button:active {
+  opacity: 0.85;
+  transform: scale(0.97);
+}
+
+input, select, textarea {
+  font-family: inherit;
+  outline: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Remove default link styles */
+a {
+  text-decoration: none;
+  color: inherit;
+}

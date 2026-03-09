@@ -1,0 +1,41 @@
+.buttonContainer {
+  width: 32px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.button {
+  border-radius: 30px;
+  padding: 4px;
+  margin: 4px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-small);
+}
+.buttonSelected {
+  background-color: var(--color-tertiary);
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+.buttonValidPoint {
+  background-color: var(--color-light-white);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+.buttonPastPoint {
+  background-color: var(--color-gray);
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+}
+.buttonInvalidPoint {
+  background-color: var(--color-gray);
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+}

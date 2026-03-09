@@ -1,0 +1,124 @@
+.container {
+  margin-top: 2px;
+  margin-bottom: 2px;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+.card {
+  flex-grow: 1;
+  background-color: var(--color-light-white);
+  border-radius: 12px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-left: 6px;
+  padding-right: 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  box-shadow: var(--shadow-medium);
+  cursor: pointer;
+}
+.headerContainer {
+  display: flex;
+  flex-direction: row;
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+.timeTextContainer {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+}
+.timeText {
+  color: var(--color-gray);
+  padding-left: 8px;
+  padding-right: 8px;
+  margin-left: 2px;
+  margin-right: 2px;
+  background-color: var(--color-gray3);
+  border-radius: 5px;
+  font-family: var(--font-regular);
+}
+.iconContainer {
+  padding-right: 8px;
+  display: flex;
+  align-items: center;
+}
+.contentContainer {
+  display: flex;
+  flex-direction: row;
+}
+.teamsContainer {
+  flex: 0.5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4px;
+}
+.imageContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-gray3);
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
+  box-shadow: var(--shadow-small);
+}
+.image {
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
+  object-fit: contain;
+}
+.teamTextContainer {
+  padding-top: 2px;
+}
+.teamText {
+  display: flex;
+  font-size: var(--size-small);
+  text-align: center;
+  font-family: var(--font-semibold);
+  color: var(--color-secondary);
+}
+.middleContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.scoreContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex: 0.8;
+}
+.scoreText {
+  font-family: var(--font-semibold);
+  padding-left: 4px;
+  padding-right: 4px;
+  font-size: var(--size-xlarge);
+}
+.roundsContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.roundWin {
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+  margin-left: 1px;
+  margin-right: 1px;
+  background-color: var(--color-tertiary);
+}
+.roundLose {
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+  margin-left: 1px;
+  margin-right: 1px;
+  background-color: var(--color-gray2);
+}

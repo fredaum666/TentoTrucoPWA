@@ -1,0 +1,78 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.centeredView {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 480px;
+}
+.modalView {
+  width: calc(100% - 42px);
+  background-color: var(--color-light-white);
+  border: 2px solid var(--color-secondary);
+  border-radius: 20px;
+  padding-top: 35px;
+  padding-bottom: 18px;
+  padding-left: 20px;
+  padding-right: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.25);
+}
+.mainText {
+  font-family: var(--font-semibold);
+  font-size: var(--size-large);
+  color: var(--color-secondary);
+  margin-bottom: 8px;
+}
+.roundText {
+  color: var(--color-gray2);
+  font-family: var(--font-medium);
+}
+.image {
+  height: 200px;
+  object-fit: contain;
+  align-self: center;
+}
+.mainImageContainer {
+  margin: 20px;
+}
+.winnerTeamTextContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+.teamText {
+  color: var(--color-secondary);
+  font-family: var(--font-game);
+  font-size: var(--size-xxlarge);
+}
+.buttonContainer {
+  margin-top: 24px;
+  margin-bottom: 8px;
+  border-radius: 20px;
+  background-color: var(--color-tertiary);
+  padding: 10px;
+  box-shadow: var(--shadow-small);
+}
+.button {
+  padding-left: 4px;
+  padding-right: 4px;
+}
+.buttonText {
+  color: var(--color-light-white);
+  font-family: var(--font-semibold);
+  text-align: center;
+}

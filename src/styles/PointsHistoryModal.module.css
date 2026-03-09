@@ -1,0 +1,162 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.centeredView {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 22px;
+  flex: 1;
+  width: 100%;
+  max-width: 480px;
+}
+.modalView {
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+  width: 90%;
+  height: 90%;
+  border-radius: 20px;
+  padding-top: 12px;
+  background-color: var(--color-light-white);
+  padding-bottom: 12px;
+  padding-left: 12px;
+  padding-right: 12px;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.25);
+}
+.mainText {
+  font-family: var(--font-game);
+  color: var(--color-tertiary);
+  font-size: var(--size-xlarge);
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+.listContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 24px;
+  overflow-y: auto;
+  width: 100%;
+}
+.flatListContainer {
+  padding-left: 24px;
+  padding-right: 24px;
+}
+.listItem {
+  align-self: center;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+}
+.teamsContainer {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 12px;
+}
+.teamAText {
+  flex: 0.5;
+  margin-right: 4px;
+  background-color: var(--color-tertiary);
+  padding: 4px;
+  border-radius: 8px;
+  font-size: var(--size-medium);
+  font-family: var(--font-semibold);
+  color: var(--color-light-white);
+  text-align: center;
+  align-self: center;
+}
+.teamBText {
+  flex: 0.5;
+  margin-left: 4px;
+  background-color: var(--color-tertiary);
+  padding: 4px;
+  border-radius: 8px;
+  font-size: var(--size-medium);
+  font-family: var(--font-semibold);
+  color: var(--color-light-white);
+  text-align: center;
+  align-self: center;
+}
+.roundTextContainer {
+  border-radius: 15px;
+  width: 26px;
+  height: 26px;
+  background-color: var(--color-secondary);
+  display: flex;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.roundText {
+  font-family: var(--font-medium);
+  color: var(--color-light-white);
+  text-align: center;
+  font-size: var(--size-medium);
+}
+.pointsTextContainer {
+  padding: 2px;
+  border-radius: 30px;
+  background-color: var(--color-gray3);
+  margin: 4px;
+  display: flex;
+  flex-direction: row;
+  flex-grow: 1;
+  justify-content: center;
+}
+.pointsText {
+  font-family: var(--font-semibold);
+  text-align: left;
+  font-size: var(--size-medium);
+  margin-left: 6px;
+  margin-right: 6px;
+  color: var(--color-secondary);
+}
+.buttonsContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  justify-content: space-between;
+  width: 100%;
+}
+.secondaryButtonContainer {
+  margin-top: 6px;
+  margin-bottom: 6px;
+  background-color: var(--color-secondary);
+  border-radius: 36px;
+  width: 150px;
+}
+.primaryButtonContainer {
+  margin-top: 6px;
+  margin-bottom: 6px;
+  background-color: var(--color-tertiary);
+  border-radius: 36px;
+  width: 150px;
+}
+.buttonBase {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  width: 100%;
+}
+.mainButtonText {
+  color: var(--color-light-white);
+  font-family: var(--font-semibold);
+}
+.buttonText {
+  color: var(--color-primary);
+  font-family: var(--font-semibold);
+  text-align: center;
+}

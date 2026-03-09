@@ -1,0 +1,21 @@
+.container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 150px;
+  height: 40px;
+}
+.line {
+  background-color: var(--color-gray);
+  height: 2px;
+  width: 50px;
+}
+.label {
+  padding-left: 6px;
+  padding-right: 6px;
+  text-align: center;
+  font-family: var(--font-semibold);
+  color: var(--color-gray);
+  font-size: var(--size-medium);
+}

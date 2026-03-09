@@ -1,0 +1,26 @@
+.scoreContainer {
+  padding-top: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.textContainer {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.scoreText {
+  color: var(--color-light-white);
+  font-size: var(--size-xxlarge);
+  font-family: var(--font-game);
+  text-align: center;
+  background-color: var(--color-tertiary);
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-medium);
+}

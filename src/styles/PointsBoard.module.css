@@ -1,0 +1,9 @@
+.container {
+  background-color: var(--color-light-tertiary);
+  align-self: center;
+  display: flex;
+  flex-direction: row;
+  padding: 8px;
+  border-radius: 12px;
+  box-shadow: var(--shadow-medium);
+}

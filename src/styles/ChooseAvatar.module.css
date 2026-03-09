@@ -1,0 +1,59 @@
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-light-white);
+  height: 100%;
+  overflow-y: auto;
+}
+.teamText {
+  margin-top: 12px;
+  font-size: var(--size-large);
+  text-align: center;
+  font-family: var(--font-semibold);
+  color: var(--color-secondary);
+  padding: 6px;
+  border-radius: 6px;
+  align-self: center;
+}
+.gridContainer {
+  display: flex;
+  flex-direction: row;
+  margin-top: 12px;
+  margin-bottom: 12px;
+  margin-left: 12px;
+  margin-right: 12px;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-content: center;
+}
+.item {
+  margin-top: 6px;
+  margin-bottom: 6px;
+  height: 90px;
+  width: 90px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 6px;
+  margin-right: 6px;
+  box-shadow: var(--shadow-small);
+  cursor: pointer;
+}
+.defaultAvatarStatus {
+  background-color: var(--color-gray3);
+}
+.selectedAvatar {
+  background-color: var(--color-tertiary);
+}
+.adversaryAvatar {
+  background-color: var(--color-gray);
+  opacity: 0.3;
+}
+.image {
+  height: 90px;
+  width: 90px;
+  object-fit: contain;
+  border-radius: 45px;
+}

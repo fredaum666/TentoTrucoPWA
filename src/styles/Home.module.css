@@ -1,0 +1,93 @@
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--color-primary);
+  height: 100%;
+}
+.firstSectionContainer {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-left: 32px;
+  padding-right: 32px;
+  padding-top: 68px;
+}
+.imageContainer {
+  padding: 24px;
+}
+.image {
+  width: 200px;
+  height: 180px;
+  object-fit: contain;
+}
+.mainTextContainer {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.mainText {
+  display: flex;
+  font-size: var(--size-xxlarge);
+  text-align: center;
+  font-family: var(--font-game);
+  color: var(--color-tertiary);
+}
+.subText {
+  display: flex;
+  text-align: center;
+  font-family: var(--font-semibold);
+  margin-left: 15px;
+  margin-right: 15px;
+  margin-top: 24px;
+  color: var(--color-secondary);
+  background-color: var(--color-primary);
+  padding: 8px;
+  font-size: var(--size-medium);
+}
+.secondSectionContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-left: 32px;
+  padding-right: 32px;
+  margin-bottom: 32px;
+}
+.buttonsContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding-top: 36px;
+  justify-content: flex-end;
+}
+.primaryButtonContainer {
+  margin-bottom: 8px;
+  border-radius: 36px;
+  background-color: var(--color-tertiary);
+}
+.secondaryButtonContainer {
+  margin-bottom: 8px;
+  border-radius: 36px;
+  background-color: var(--color-secondary);
+}
+.button {
+  padding: 12px;
+  display: flex;
+  flex-direction: row;
+  width: 200px;
+  justify-content: center;
+}
+.buttonText {
+  font-size: var(--size-medium);
+  color: var(--color-primary);
+  font-family: var(--font-semibold);
+}
+.mainButtonText {
+  color: var(--color-light-white);
+  font-family: var(--font-semibold);
+}

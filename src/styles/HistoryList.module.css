@@ -1,0 +1,71 @@
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  height: 100%;
+}
+.listContainer {
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+.buttonContainer {
+  margin-top: 4px;
+  margin-bottom: 4px;
+  align-self: center;
+  display: flex;
+  justify-content: center;
+}
+.emptyContainer {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 40px 0;
+}
+.emptyImage {
+  width: 200px;
+  height: 150px;
+  object-fit: contain;
+}
+.emptyText {
+  font-family: var(--font-bold);
+  color: var(--color-secondary);
+  font-size: var(--size-xlarge);
+  text-align: center;
+  margin-left: 36px;
+  margin-right: 36px;
+  background-color: var(--color-primary);
+}
+.button {
+  background-color: var(--color-tertiary);
+  border-radius: 24px;
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  box-shadow: var(--shadow-small);
+}
+.buttonText {
+  font-family: var(--font-semibold);
+  color: var(--color-light-white);
+}
+.activityContainer {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.spinner {
+  width: 24px;
+  height: 24px;
+  border: 3px solid var(--color-gray3);
+  border-top-color: var(--color-tertiary);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

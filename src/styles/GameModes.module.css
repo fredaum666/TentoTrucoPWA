@@ -1,0 +1,22 @@
+.pickerContainer {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  background-color: var(--color-gray3);
+  border-radius: 30px;
+  margin-left: 20px;
+  margin-right: 20px;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-bottom: 16px;
+}
+.picker {
+  background-color: var(--color-gray3);
+  border: none;
+  border-radius: 30px;
+  flex-grow: 1;
+  padding: 8px 4px;
+  font-family: var(--font-semibold);
+  color: var(--color-gray);
+  font-size: var(--size-medium);
+}

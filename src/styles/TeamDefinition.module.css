@@ -1,0 +1,57 @@
+.container {}
+.separator {
+  height: 1px;
+  background-color: var(--color-gray3);
+  margin-left: 30px;
+  margin-right: 30px;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+.teamSettingsContainer {
+  display: flex;
+  flex-direction: row;
+  margin-left: 20px;
+  margin-right: 20px;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.avatarContainer {
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.avatar {
+  width: 48px;
+  height: 48px;
+  border: 2px solid var(--color-gray3);
+  border-radius: 25px;
+  object-fit: contain;
+  background-color: var(--color-gray3);
+}
+.teamInputContainer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-left: 10px;
+  padding-right: 10px;
+  flex-direction: row;
+  background-color: var(--color-gray3);
+  border-radius: 23px;
+  flex: 1;
+}
+.teamInputText {
+  font-family: var(--font-semibold);
+  color: var(--color-gray);
+  flex-grow: 1;
+  border: none;
+  background: transparent;
+  font-size: var(--size-medium);
+}
+.teamInputText::placeholder {
+  color: var(--color-gray2);
+}

@@ -1,0 +1,41 @@
+.container {
+  margin: 12px;
+  background-color: var(--color-gray3);
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 12px;
+}
+.textContainer {
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--color-secondary);
+  flex-grow: 1;
+  flex: 1;
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+.teamsText {
+  text-align: center;
+  color: var(--color-light-white);
+  font-size: var(--size-medium);
+  font-family: var(--font-medium);
+}
+.markerContainer {
+  display: flex;
+  flex-direction: row;
+}
+.marker {
+  width: 10px;
+  height: 10px;
+  margin: 2px;
+  border-radius: 5px;
+}
+.winMarker {
+  background-color: var(--color-tertiary);
+}
+.clearMarker {
+  background-color: var(--color-light-white);
+}

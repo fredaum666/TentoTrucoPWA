@@ -1,0 +1,178 @@
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow-y: auto;
+}
+.contentContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--color-primary);
+  padding-bottom: 16px;
+}
+.titleContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.mainText {
+  font-family: var(--font-bold);
+  font-size: var(--size-large);
+  color: var(--color-secondary);
+}
+.avatarContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 24px;
+  position: relative;
+}
+.victory {
+  height: 300px;
+  width: 300px;
+  object-fit: contain;
+  align-self: center;
+}
+.avatarBackground {
+  border-radius: 55px;
+  background-color: var(--color-light-tertiary);
+  display: flex;
+  justify-content: space-around;
+  position: absolute;
+  top: 96px;
+}
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50px;
+  align-self: center;
+  object-fit: contain;
+}
+.winnerTeamText {
+  margin-top: 12px;
+  font-family: var(--font-game);
+  font-size: var(--size-xxlarge);
+  color: var(--color-tertiary);
+}
+.loserTeamText {
+  font-family: var(--font-game);
+  font-size: var(--size-large);
+  color: var(--color-tertiary);
+}
+.scoreText {
+  font-family: var(--font-game);
+  color: var(--color-tertiary);
+  font-size: var(--size-xlarge);
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+.buttonText {
+  color: var(--color-primary);
+  font-family: var(--font-bold);
+  text-align: center;
+}
+.primaryButtonContainer {
+  margin-top: 12px;
+  border-radius: 20px;
+  background-color: var(--color-tertiary);
+  box-shadow: var(--shadow-small);
+  width: 150px;
+}
+.secondaryButtonContainer {
+  margin-top: 12px;
+  border-radius: 20px;
+  background-color: var(--color-secondary);
+  box-shadow: var(--shadow-small);
+  width: 150px;
+}
+.button {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 18px;
+  padding-right: 18px;
+  width: 100%;
+  text-align: center;
+}
+.roundsContainer {
+  margin-left: 12px;
+  margin-right: 12px;
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+.singleRoundContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.roundsScoreContainer {
+  border-radius: 12px;
+  border: 2px solid var(--color-secondary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4px;
+}
+.roundScoreText {
+  color: var(--color-secondary);
+  font-family: var(--font-game);
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+.roundMark {
+  width: 12px;
+  height: 12px;
+  border-radius: 6px;
+  margin: 6px;
+}
+.winnerMark {
+  background-color: var(--color-tertiary);
+}
+.loserMark {
+  background-color: var(--color-gray2);
+}
+.footerContainer {
+  display: flex;
+  justify-content: center;
+  flex: 1;
+  align-items: flex-end;
+  margin-bottom: 24px;
+}
+.footerRowContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-self: center;
+  gap: 12px;
+}
+.footerLogo {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  align-self: center;
+}
+.footerText {
+  align-self: center;
+  margin-left: 6px;
+  margin-right: 10px;
+  font-family: var(--font-semibold);
+  color: var(--color-secondary);
+}
+.buttonsContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  align-items: flex-end;
+  margin-bottom: 24px;
+}
