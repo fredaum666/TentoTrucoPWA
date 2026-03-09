@@ -101,7 +101,7 @@ export default function EndGame() {
     <div className={s.container}>
       <div ref={viewToSnapshot} className={s.contentContainer}>
         <div className={s.avatarContainer}>
-          <img src="/assets/victory.png" alt="victory" className={s.victory} />
+          <img src={`${import.meta.env.BASE_URL}assets/victory.png`} alt="victory" className={s.victory} />
           <div className={s.avatarBackground}>
             <img src={result.winnerAvatar} alt={result.winnerTeam} className={s.avatar} />
           </div>
@@ -138,7 +138,7 @@ export default function EndGame() {
         <div className={s.footerContainer}>
           <div className={s.footerRowContainer}>
             <FaGooglePlay size={16} color="var(--color-secondary)" />
-            <img src="/assets/logo.png" alt="logo" className={s.footerLogo} />
+            <img src={`${import.meta.env.BASE_URL}assets/logo.png`} alt="logo" className={s.footerLogo} />
           </div>
           <span className={s.footerText}>Marcador de Truco</span>
           <span className={s.footerText}>by bittersoftware</span>

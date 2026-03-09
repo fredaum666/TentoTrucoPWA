@@ -19,7 +19,7 @@ export const EndMatchModal = ({
           <span className={styles.roundText}>Melhor de {max}</span>
           <div className={styles.mainImageContainer}>
             <img
-              src="/assets/trophy.png"
+              src={`${import.meta.env.BASE_URL}assets/trophy.png`}
               alt="trophy"
               className={styles.image}
             />

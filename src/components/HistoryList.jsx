@@ -67,7 +67,7 @@ export const HistoryList = () => {
     return (
       <div className={styles.emptyContainer}>
         <img
-          src="/assets/empty.png"
+          src={`${import.meta.env.BASE_URL}assets/empty.png`}
           alt="Sem histórico"
           className={styles.emptyImage}
         />

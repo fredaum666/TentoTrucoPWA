@@ -23,7 +23,7 @@ export default function NewGame() {
     <div
       className={styles.container}
       style={{
-        backgroundImage: 'url(/assets/bg_center.png)',
+        backgroundImage: `url(${import.meta.env.BASE_URL}assets/bg_center.png)`,
         backgroundSize: 'cover',
         backgroundPosition: 'center'
       }}

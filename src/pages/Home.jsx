@@ -37,14 +37,14 @@ export default function Home() {
     <div
       className={styles.container}
       style={{
-        backgroundImage: 'url(/assets/bg_center.png)',
+        backgroundImage: `url(${import.meta.env.BASE_URL}assets/bg_center.png)`,
         backgroundSize: 'cover',
         backgroundPosition: 'center'
       }}
     >
       <div className={styles.firstSectionContainer}>
         <div className={styles.imageContainer}>
-          <img src="/assets/logo.png" alt="Marcador de Truco" className={styles.image} />
+          <img src={`${import.meta.env.BASE_URL}assets/logo.png`} alt="Marcador de Truco" className={styles.image} />
         </div>
         <div className={styles.mainTextContainer}>
           <span className={styles.mainText}>Marcador de Truco</span>

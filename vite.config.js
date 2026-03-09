@@ -36,6 +36,7 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,ico,png,svg,otf,ttf,woff,woff2}'],
+        globIgnores: ['**/adaptive-icon.png'],
       }
     })
   ],

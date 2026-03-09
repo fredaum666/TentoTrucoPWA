@@ -1,12 +1,14 @@
-const avatar1 = '/images/avatars/avatar1.png';
-const avatar2 = '/images/avatars/avatar2.png';
-const avatar3 = '/images/avatars/avatar3.png';
-const avatar4 = '/images/avatars/avatar4.png';
-const avatar5 = '/images/avatars/avatar5.png';
-const avatar6 = '/images/avatars/avatar6.png';
-const avatar7 = '/images/avatars/avatar7.png';
-const avatar8 = '/images/avatars/avatar8.png';
-const avatar9 = '/images/avatars/avatar9.png';
+const base = import.meta.env.BASE_URL;
+
+const avatar1 = `${base}images/avatars/avatar1.png`;
+const avatar2 = `${base}images/avatars/avatar2.png`;
+const avatar3 = `${base}images/avatars/avatar3.png`;
+const avatar4 = `${base}images/avatars/avatar4.png`;
+const avatar5 = `${base}images/avatars/avatar5.png`;
+const avatar6 = `${base}images/avatars/avatar6.png`;
+const avatar7 = `${base}images/avatars/avatar7.png`;
+const avatar8 = `${base}images/avatars/avatar8.png`;
+const avatar9 = `${base}images/avatars/avatar9.png`;
 
 export default {
   avatar1,
